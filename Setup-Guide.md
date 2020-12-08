@@ -34,6 +34,8 @@ Then, click on "Copy".
 <br>
 Paste the token you just copied into notepad keep track of it.
 
+![Token location](https://i.imgur.com/6DSuKiJ.png)
+
 **Please take special care: You should never share this secret information with anybody you don't fully trust.**
 
 ### 4. Install the software
