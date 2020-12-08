@@ -64,7 +64,7 @@ Click the newly appeared "Join my server" button. A browser window should appear
 We recommend creating a new Discord server for this purpose.
 <br>
 <br>
-Good job! The plugin is now ready to send and receive messages to and from Discord.
+Good job! The plugin is now ready to receive messages to and from Discord.
 
 ### 6. Set-Up chat channels
 
