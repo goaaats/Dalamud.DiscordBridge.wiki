@@ -58,3 +58,35 @@ Click "Save". After a few seconds, the "Status" message should turn green, indic
 Click the newly appeared "Join my server" button. A browser window should appear, allowing you to choose a Discord server to use the plugin with.
 <br>
 We recommend creating a new Discord server for this purpose.
+<br>
+<br>
+Good job! The plugin is now ready to send and receive messages to and from Discord.
+
+### 6. Set-Up chat channels
+
+In your discord server, type ``xl!help``. You will see a list of available commands.
+<br>
+<br>
+We will be using the ``xl!setchannel`` command to indicate to the plugin that this channel should be used to receive chat messages.
+<br>
+For starters, you can use the ``xl!setchannel any`` command which will turn all regular chat kinds on for this channel.
+<br>
+Immediately, you will see a list of kinds you just enabled. With ``xl!unsetchannel``, you can then selectively turn off kinds that you do not wish to receive, like say chat.
+<br>
+<br>
+You can set up as many channels as you wish on as many servers as you wish. Only you will be able to change these settings.
+
+### 7. Set up Duty Finder notifications
+
+The plugin can notify you about Duty Finder finishing its search for a duty.
+<br>
+To enable this feature, just type ``xl!toggledf`` command. To turn it off, just run the command again.
+
+### 8. Set up prefixes
+
+To personalize your experience, you can set prefixes for specific chat kinds.
+<br>
+<br>
+For example, running the command ``xl!setprefix nn 💩`` will cause all Novice Network messages to show up with the ``💩`` emoji.
+<br>
+You can use this to gain better visibility of incoming messages.
