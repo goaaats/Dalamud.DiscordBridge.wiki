@@ -1,13 +1,15 @@
-Welcome, and thank you for choosing the Dalamud Discord Bridge 2020 Edition software.
+Welcome to the 2020 guide for the Dalamud Discord Bridge.
 
-Feel free to follow these simple and easy-to-understand steps at your own discretion to set up your software and begin your Discord bridging experience. 
+Follow these simple and easy-to-understand steps to set up the bridge between Discord and Dalamud.
+
+Thank You!
 
 
 ***
 
 ### 1. Create Discord application
 
-For this step, please head over to the [Discord developers interface](https://discord.com/developers/applications) and log in with your discord account.
+Please head over to the [Discord developers interface](https://discord.com/developers/applications) and log in with your discord account.
 <br>
 Then, click on "New Application".
 <br>
@@ -30,30 +32,30 @@ On the same page, click on the blue "Click to reveal token" link.
 <br>
 Then, click on "Copy".
 <br>
-Paste the token you just copied into your preferred note-taking solution to keep track of it.
+Paste the token you just copied into notepad keep track of it.
 
-Please take special care: You should never share this secret information with anybody you don't fully trust.
+**Please take special care: You should never share this secret information with anybody you don't fully trust.**
 
 ### 4. Install the software
 
 In your FFXIV game, please enter the ``/xlplugins`` command into the chat window.
 <br>
-You should note a new window appearing, showing many plugins for you to choose from.
+A window should appear, showing many plugins for you to choose from.
 <br>
-Please click on the "Dalamud Discord Bridge" entry and then click "Install".
+Please click on the "Dalamud Discord Bridge" plugin and then click "Install".
 
-If you receive any error messages or cannot install the plugin, please refer to our support staff at our Discord server.
+If you receive an error message or cannot install the plugin, please refer to our support staff in our Discord server.
 
 ### 5. Set-Up the plugin
 
-In chat, please now enter ``/pdiscord``.
+In in-game chat, please enter ``/pdiscord``.
 <br>
-Please now enter the previously acquired TOKEN into the respective field.
+Paste the previously acquired TOKEN into the respective field.
 <br>
-Please also enter your Discord username into the respective field, in the format ``username#1234``.
+Please enter your Discord username into the respective field, in the format ``username#1234``.
 <br>
 <br>
-Click "Save". After a few seconds, the "Status" message should turn green, indicating that everything worked out just fine.
+Click "Save". After a few seconds, the "Status" message should turn green, indicating that everything connected properly.
 <br>
 Click the newly appeared "Join my server" button. A browser window should appear, allowing you to choose a Discord server to use the plugin with.
 <br>
@@ -64,23 +66,23 @@ Good job! The plugin is now ready to send and receive messages to and from Disco
 
 ### 6. Set-Up chat channels
 
-In your discord server, type ``xl!help``. You will see a list of available commands.
+In your discord server, type ``xl!help`` to see a list of available commands.
 <br>
 <br>
-We will be using the ``xl!setchannel`` command to indicate to the plugin that this channel should be used to receive chat messages.
+Using the ``xl!setchannel`` command will indicate to the plugin that this channel should be used to receive chat messages.
 <br>
-For starters, you can use the ``xl!setchannel any`` command which will turn all regular chat kinds on for this channel.
+You can use the ``xl!setchannel any`` command which will turn all regular chat kinds on for this channel.
 <br>
-Immediately, you will see a list of kinds you just enabled. With ``xl!unsetchannel``, you can then selectively turn off kinds that you do not wish to receive, like say chat.
+Immediately, you will see a list of kinds you just enabled. With ``xl!unsetchannel``, you can then selectively turn off kinds that you do not wish to receive, like shout chat.
 <br>
 <br>
-You can set up as many channels as you wish on as many servers as you wish. Only you will be able to change these settings.
+You can set up as many channels as you wish on as many servers as you wish. **Only you will be able to change these settings.**
 
 ### 7. Set up Duty Finder notifications
 
 The plugin can notify you about Duty Finder finishing its search for a duty.
 <br>
-To enable this feature, just type ``xl!toggledf`` command. To turn it off, just run the command again.
+To enable this feature in a given channel, type ``xl!toggledf`` command. To turn it off, run the command again.
 
 ### 8. Set up prefixes
 
@@ -89,7 +91,7 @@ To personalize your experience, you can set prefixes for specific chat kinds.
 <br>
 For example, running the command ``xl!setprefix nn 💩`` will cause all Novice Network messages to show up with the ``💩`` emoji.
 <br>
-You can use this to gain better visibility of incoming messages.
+You can use this to increase the visibility of incoming messages.
 
 
 
