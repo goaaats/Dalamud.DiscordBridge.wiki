@@ -1,6 +1,6 @@
 Welcome, and thank you for choosing the Dalamud Discord Bridge 2020 Edition software.
 
-Feel free to follow the following simple and easy-to-understand steps at your own discretion to set up your software and begin your Discord bridging experience. 
+Feel free to follow these simple and easy-to-understand steps at your own discretion to set up your software and begin your Discord bridging experience. 
 
 
 ***
