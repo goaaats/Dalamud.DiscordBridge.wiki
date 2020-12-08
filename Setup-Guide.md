@@ -90,3 +90,9 @@ To personalize your experience, you can set prefixes for specific chat kinds.
 For example, running the command ``xl!setprefix nn 💩`` will cause all Novice Network messages to show up with the ``💩`` emoji.
 <br>
 You can use this to gain better visibility of incoming messages.
+
+
+
+### Great job!
+
+You have successfully completed our tour of the Dalamud Discord Bridge. Have fun!
